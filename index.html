@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oxford Kids - Sir Ali & Miss Maryam</title>
+<style>
+*{box-sizing:border-box;font-family:system-ui}
+body{margin:0;background:#fdf6e3}
+.top{background:#fff;padding:14px;text-align:center;border-bottom:3px solid #ffd166}
+.top b{font-size:22px;color:#0b4f6c}
+.top span{color:#ff7b00}
+.card{background:#fff;margin:12px;border-radius:18px;padding:14px;box-shadow:0 4px 12px #0001}
+button{border:0;border-radius:12px;padding:12px 16px;font-size:16px;font-weight:700;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g{background:#ffefc2}.b{background:#d9f2ff}.p{background:#ffe0ec}.gr{background:#d9ffd9}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px;border-top:2px solid #eee}
+.nav button{background:#fff;font-size:13px}
+.active{background:#0b4f6c!important;color:#fff!important}
+.page{display:none;padding-bottom:80px}.show{display:block}
+.big{font-size:42px;text-align:center}
+.teacher{display:flex;gap:10px;align-items:center}
+.teacher img{width:60px;height:60px;border-radius:50%;background:#ffd166;display:flex;align-items:center;justify-content:center;font-size:28px}
+.story{background:#fff3d6;padding:12px;border-radius:14px;margin:8px 0}
+</style>
+</head>
+<body>
+<div class="top"><b>OXFORD <span>KIDS</span></b><br><small>Sir Ali & Miss Maryam Ki Game</small></div>
+
+<div id="home" class="page show">
+<div class="card"><div class="big">👋</div><h2>Assalam-o-Alaikum Bachon!</h2><p>Miss Maryam aur Sir Ali ke sath seekho, khelo aur kahani suno.</p>
+<button onclick="speak('Assalam o Alaikum bachon, main Miss Maryam hoon')">🔊 Miss Maryam Suno</button>
+<button onclick="speak('Assalam o Alaikum, main Sir Ali hoon')">🔊 Sir Ali Suno</button></div>
+<div class="card"><h3>Teachers</h3>
+<div class="teacher"><div>👩‍🏫</div><div><b>Miss Maryam</b><br>Urdu + English + Alif Bay</div></div><br>
+<div class="teacher"><div>👨‍🏫</div><div><b>Sir Ali</b><br>Science + Janwar + Math</div></div></div>
+<div class="card"><h3>Aaj Kya Seekhna Hai?</h3><div class="grid">
+<button class="g" onclick="show('learn')">🔤 Alif Bay</button>
+<button class="b" onclick="show('learn')">🥕 Sabziyan</button>
+<button class="p" onclick="show('learn')">🍎 Phal</button>
+<button class="gr" onclick="show('learn')">🦁 Janwar</button>
+</div></div>
+</div>
+
+<div id="learn" class="page">
+<div class="card"><h2>🔤 Alif Bay - Miss Maryam</h2>
+<button onclick="speak('Alif se Allah')">Alif se Allah</button><br><br>
+<button onclick="speak('Bay se Bakri')">Bay se Bakri</button><br><br>
+<button onclick="speak('Pay se Patang, Patang ko English mein Kite kehte hain')">Pay se Patang - Kite</button></div>
+<div class="card"><h2>🥕 Sabziyan - Oxford Style</h2>
+<button onclick="speak('Tamatar ko English mein Tomato kehte hain')">🍅 Tamatar - Tomato</button><br><br>
+<button onclick="speak('Aloo ko English mein Potato kehte hain')">🥔 Aloo - Potato</button><br><br>
+<button onclick="speak('Gajar ko English mein Carrot kehte hain')">🥕 Gajar - Carrot</button></div>
+<div class="card"><h2>🦁 Janwar - Sir Ali</h2>
+<button onclick="speak('Sher ko English mein Lion kehte hain')">🦁 Sher - Lion</button><br><br>
+<button onclick="speak('Billi ko English mein Cat kehte hain')">🐱 Billi - Cat</button><br><br>
+<button onclick="speak('Kutta ko English mein Dog kehte hain')">🐶 Kutta - Dog</button></div>
+</div>
+
+<div id="levels" class="page">
+<div class="card"><h2>🎮 Levels - Alag Game</h2>
+<button style="width:100%;background:#ffd166" onclick="speak('Level 1 Alif Bay')">Level 1: Alif Bay ▶️</button><br><br>
+<button style="width:100%;background:#aee7ff" onclick="speak('Level 2 Sabziyan')">Level 2: Sabziyan ▶️</button><br><br>
+<button style="width:100%;background:#ffc2d4" onclick="speak('Level 3 Janwar')">Level 3: Janwar ▶️</button><br><br>
+<button style="width:100%;background:#c2ffcc" onclick="speak('Level 4 Kahaniyan')">Level 4: Kahaniyan ▶️</button>
+<p>Sada levels, koi star nahi.</p></div>
+</div>
+
+<div id="stories" class="page">
+<div class="card"><h2>📖 Kahaniyan - Play Wali</h2>
+<div class="story"><b>1. Ek Gaon Mein Ek Bacha Rehta Tha</b><br><button onclick="speak('Ek gaon mein ek bacha rehta tha, wo roz subah uth kar ammi ki madad karta tha, sab us se pyar karte thay')">▶️ Play Kahani</button></div>
+<div class="story"><b>2. Chanda Mama Ki Kahani</b><br><button onclick="speak('Chanda mama door ke, poa pakaye gur ke')">▶️ Play Kahani</button></div>
+<div class="story"><b>3. Bhalu Aur Chidiya</b><br><button onclick="speak('Ek jangal mein ek bhalu aur chidiya rehte thay, dono ache dost thay')">▶️ Play Kahani</button></div>
+</div>
+</div>
+
+<div class="nav">
+<button id="b-home" class="active" onclick="show('home')">🏠 Home</button>
+<button id="b-learn" onclick="show('learn')">📚 Learn</button>
+<button id="b-levels" onclick="show('levels')">🎮 Levels</button>
+<button id="b-stories" onclick="show('stories')">📖 Stories</button>
+</div>
+
+<script>
+function show(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));
+document.getElementById(id).classList.add('show');
+document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+document.getElementById('b-'+id).classList.add('active');
+}
+function speak(t){
+let u=new SpeechSynthesisUtterance(t);
+u.lang='ur-PK'; u.pitch=1.3; u.rate=0.9;
+speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+</script>
+</body>
+</html>
